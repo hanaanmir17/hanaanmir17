@@ -32,12 +32,7 @@
 <br>
 <br>
 
-<table>
-<tr>
-<td valign="top"><img src="./portrait.svg" width="360" alt="Hanaan Mir — ASCII portrait" /></td>
-<td valign="top"><img src="./wordmark.svg" width="460" alt="HANAAN — ASCII wordmark" /></td>
-</tr>
-</table>
+
 
 <p><img src="https://img.shields.io/badge/-SAP-0FAAFF?style=flat-square&logo=sap&logoColor=white" height="22" align="center" alt="SAP" /> <b>TSE-1 @ SAP x WalkMe | MSc @ Leeds Beckett University</b></p>
 <p>In love with Technology!</p>
